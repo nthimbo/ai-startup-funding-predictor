@@ -1,0 +1,24 @@
+[
+  {
+    "sector": "fintech",
+    "stage": "seed",
+    "region": "africa",
+    "team_size": 10,
+    "mrr_usd": 12000,
+    "growth_rate_pct": 20,
+    "burn_usd": 8000,
+    "runway_months": 10,
+    "pitch_quality": 4
+  },
+  {
+    "sector": "agritech",
+    "stage": "mvp",
+    "region": "africa",
+    "team_size": 7,
+    "mrr_usd": 2500,
+    "growth_rate_pct": 8,
+    "burn_usd": 6000,
+    "runway_months": 5,
+    "pitch_quality": 3
+  }
+]
